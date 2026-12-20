@@ -27,9 +27,14 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Ashan Iduranga, software engineering undergraduate">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <!-- Favicons. Google search needs a PNG/ICO at a multiple of 48px, so the
+       raster versions come first; the SVG is for browsers that prefer it. -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icons/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/assets/icons/favicon-192x192.png" type="image/png" sizes="192x192">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
   <!-- Icon used when someone adds the site to an iPhone/iPad home screen (180 x 180) -->
-  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 
   <!-- Structured data: tells Google who this site is about (name, studies, profiles).
        Keep it in step with the About section. Test it at search.google.com/test/rich-results -->
