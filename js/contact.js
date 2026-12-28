@@ -7,6 +7,7 @@
     already written, addressed to CONTACT_EMAIL. (There's no server behind this site.)
     The form is NOT cleared afterwards: if no email app opened, the message isn't lost.
   - initCopyButtons(): "Copy" buttons (data-copy="...") copy text, e.g. the email address.
+    .is-copied swaps the copy icon for a check (css/components.css), only when it worked.
 */
 
 const CONTACT_EMAIL = "idurangaashan2001@gmail.com";

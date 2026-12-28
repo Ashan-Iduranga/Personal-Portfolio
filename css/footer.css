@@ -39,6 +39,13 @@
   color: var(--color-accent);
 }
 
+/* Touch screens need a tap area of at least 44px */
+@media (max-width: 899px) {
+  .footer__top {
+    min-height: 44px;
+  }
+}
+
 /* Phone: stack everything in the centre */
 @media (max-width: 559px) {
   .footer__inner {

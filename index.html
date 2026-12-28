@@ -105,8 +105,8 @@
       <nav class="navbar__menu" id="navbar-menu" aria-label="Main">
         <!-- data-stagger: the mobile menu brings these links in one after another -->
         <ul class="navbar__links" data-stagger>
-          <li><a class="navbar__link" href="#about">About</a></li>
           <li><a class="navbar__link" href="#projects">Projects</a></li>
+          <li><a class="navbar__link" href="#about">About</a></li>
           <li><a class="navbar__link" href="#skills">Skills</a></li>
           <li><a class="navbar__link navbar__link--mobile-only" href="#contact">Contact</a></li>
         </ul>
@@ -163,22 +163,23 @@
             <span class="hero__status-dot" aria-hidden="true"></span>
             Learning by building, one project at a time.
           </p>
-          <!-- GitHub comes first: seeing the real code is the main thing a visitor should do -->
+          <!-- Projects come first: seeing the work is the main thing a visitor should do.
+               GitHub and LinkedIn sit in the same row as icon buttons. -->
           <div class="hero__actions">
-            <a class="btn btn--primary" href="https://github.com/Ashan-Iduranga" target="_blank" rel="noopener">
-              <i class="ph ph-github-logo" aria-hidden="true"></i> See my code on GitHub
-            </a>
-            <a class="btn btn--ghost" href="https://www.linkedin.com/in/ashan-iduranga" target="_blank" rel="noopener">
-              <i class="ph ph-linkedin-logo" aria-hidden="true"></i> LinkedIn
+            <a class="btn btn--primary" href="#projects">
+              See my projects <i class="ph ph-arrow-down" aria-hidden="true"></i>
             </a>
             <!-- Replace assets/cv/ashan-iduranga-cv.pdf with your real CV (same file name) -->
             <a class="btn btn--ghost" href="assets/cv/ashan-iduranga-cv.pdf" download>
               <i class="ph ph-download-simple" aria-hidden="true"></i> Download CV
             </a>
+            <a class="icon-btn icon-btn--large" href="https://github.com/Ashan-Iduranga" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="ph ph-github-logo" aria-hidden="true"></i>
+            </a>
+            <a class="icon-btn icon-btn--large" href="https://www.linkedin.com/in/ashan-iduranga" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <i class="ph ph-linkedin-logo" aria-hidden="true"></i>
+            </a>
           </div>
-          <a class="hero__more" href="#projects">
-            Or scroll to the projects <i class="ph ph-arrow-down" aria-hidden="true"></i>
-          </a>
         </div>
 
         <figure class="hero__media">
@@ -188,6 +189,30 @@
                data-fallback="https://picsum.photos/seed/ashan-hero-studio/900/1200?grayscale"
                alt="Portrait of Ashan Iduranga" width="896" height="1200" fetchpriority="high">
         </figure>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="projects-title" data-split="rise">Things I've built</h2>
+          <p class="section-lead">For clients, for myself and for university.</p>
+        </header>
+
+        <!-- Project cards are rendered by js/projects.js from js/data/projects.js -->
+        <div class="projects__grid" id="projects-grid"></div>
+
+        <!-- One GitHub link for all the projects, instead of a link on every card -->
+        <div class="projects__more reveal">
+          <a class="btn btn--ghost" href="https://github.com/Ashan-Iduranga" target="_blank" rel="noopener">
+            <i class="ph ph-github-logo" aria-hidden="true"></i> See all my code on GitHub
+            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- "On the workbench" ideas, rendered by js/projects.js from BREWING in js/data/projects.js -->
+        <div class="projects__brewing" id="projects-brewing"></div>
       </div>
     </section>
 
@@ -242,30 +267,6 @@
       </div>
     </section>
 
-    <!-- ========== PROJECTS ========== -->
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <h2 class="section-title" id="projects-title" data-split="rise">Things I've built</h2>
-          <p class="section-lead">For clients, for myself and for university.</p>
-        </header>
-
-        <!-- Project cards are rendered by js/projects.js from js/data/projects.js -->
-        <div class="projects__grid" id="projects-grid"></div>
-
-        <!-- One GitHub link for all the projects, instead of a link on every card -->
-        <div class="projects__more reveal">
-          <a class="btn btn--ghost" href="https://github.com/Ashan-Iduranga" target="_blank" rel="noopener">
-            <i class="ph ph-github-logo" aria-hidden="true"></i> See all my code on GitHub
-            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
-          </a>
-        </div>
-
-        <!-- "On the workbench" ideas, rendered by js/projects.js from BREWING in js/data/projects.js -->
-        <div class="projects__brewing" id="projects-brewing"></div>
-      </div>
-    </section>
-
     <!-- ========== SKILLS ========== -->
     <section class="section skills" id="skills" aria-labelledby="skills-title">
       <div class="container">
@@ -293,7 +294,8 @@
                 <a href="mailto:idurangaashan2001@gmail.com">idurangaashan2001@gmail.com</a>
                 <!-- Copies the address, for visitors without an email app (js/contact.js) -->
                 <button class="copy-btn" id="copy-email" type="button" data-copy="idurangaashan2001@gmail.com">
-                  <i class="ph ph-copy" aria-hidden="true"></i> <span class="copy-btn__label" aria-live="polite">Copy</span>
+                  <span class="copy-btn__icons" aria-hidden="true"><i class="ph ph-copy copy-btn__copy"></i><i class="ph ph-check copy-btn__check"></i></span>
+                  <span class="copy-btn__label" aria-live="polite">Copy</span>
                 </button>
               </li>
               <li>

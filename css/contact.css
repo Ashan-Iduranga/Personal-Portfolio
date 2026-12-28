@@ -62,13 +62,14 @@
 }
 
 .contact__details a {
-  border-bottom: 1px solid var(--color-border-strong);
-  transition: color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
+  text-decoration: underline 1px var(--color-border-strong);
+  text-underline-offset: 0.35em;
+  transition: color var(--duration-fast) var(--ease-out), text-decoration-color var(--duration-fast) var(--ease-out);
 }
 
 .contact__details a:hover {
   color: var(--color-accent);
-  border-color: var(--color-accent);
+  text-decoration-color: var(--color-accent);
 }
 
 .contact__form {
@@ -111,7 +112,15 @@
   }
 
   .contact__details {
+    gap: var(--space-1);   /* the taller links below already space the rows out */
     padding-top: var(--space-6);
+  }
+
+  /* Touch screens need a tap area of at least 44px */
+  .contact__details a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
 }
 

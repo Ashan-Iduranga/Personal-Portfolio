@@ -199,17 +199,37 @@
   gap: var(--space-3);
 }
 
-/* Theme toggle shows a sun in dark mode and a moon in light mode */
-.theme-icon--moon {
-  display: none;
+/* Theme toggle shows a sun in dark mode and a moon in light mode.
+   Both icons sit in the same grid cell; one turns away as the other turns in. */
+.theme-icon {
+  grid-area: 1 / 1;
+  transition:
+    opacity var(--duration-fast) var(--ease-out),
+    transform var(--duration-fast) var(--ease-out);
 }
 
+.theme-icon--moon,
 [data-theme-current="light"] .theme-icon--sun {
-  display: none;
+  opacity: 0;
 }
 
 [data-theme-current="light"] .theme-icon--moon {
-  display: inline;
+  opacity: 1;
+}
+
+/* The turn only for visitors who haven't asked for less motion; others get the plain crossfade */
+@media (prefers-reduced-motion: no-preference) {
+  .theme-icon--moon {
+    transform: rotate(-90deg) scale(0.8);
+  }
+
+  [data-theme-current="light"] .theme-icon--moon {
+    transform: none;
+  }
+
+  [data-theme-current="light"] .theme-icon--sun {
+    transform: rotate(90deg) scale(0.8);
+  }
 }
 
 /* Hamburger button: hidden on desktop.

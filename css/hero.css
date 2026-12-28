@@ -1,7 +1,7 @@
 /*
   hero.css
   The first screen: giant name, short intro, availability line,
-  the GitHub / LinkedIn buttons, and a portrait.
+  the projects / CV buttons with GitHub and LinkedIn icons, and a portrait.
 */
 
 .hero {
@@ -76,20 +76,11 @@
   margin-top: var(--space-6);
 }
 
-/* Quiet text link under the buttons, for visitors who'd rather keep scrolling */
-.hero__more {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  min-height: 40px;
-  margin-top: var(--space-3);
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
-  transition: color var(--duration-fast) var(--ease-out);
-}
-
-.hero__more:hover {
-  color: var(--color-accent);
+/* Small laptops: keep the row on one line, it may reach slightly over the photo like the name does */
+@media (min-width: 900px) {
+  .hero__actions {
+    min-width: max-content;
+  }
 }
 
 /* ---------- Portrait ---------- */
@@ -131,8 +122,7 @@
   .hero__line,
   .hero__lead,
   .hero__status,
-  .hero__actions,
-  .hero__more {
+  .hero__actions {
     animation: hero-rise var(--duration-slow) var(--ease-out) both;
   }
 
@@ -141,7 +131,6 @@
   .hero__lead { animation-delay: 360ms; }
   .hero__status { animation-delay: 420ms; }
   .hero__actions { animation-delay: 480ms; }
-  .hero__more { animation-delay: 540ms; }
 
   .hero__media {
     animation: hero-unveil 1.4s var(--ease-out) 150ms both;
@@ -195,8 +184,13 @@
   }
 }
 
-@media (max-width: 479px) {
+/* Phone: the main button gets its own line, the CV button and the two icons share the next */
+@media (max-width: 559px) {
   .hero__actions .btn {
     flex: 1 1 100%;
+  }
+
+  .hero__actions .btn--ghost {
+    flex: 1 1 0;
   }
 }

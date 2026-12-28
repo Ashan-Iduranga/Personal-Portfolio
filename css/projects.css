@@ -148,13 +148,22 @@
   min-height: 32px;
   font-size: var(--text-sm);
   font-weight: 500;
-  border-bottom: 1px solid var(--color-border-strong);
-  transition: color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
+  transition: color var(--duration-fast) var(--ease-out);
 }
 
 .project-card__link:hover {
   color: var(--color-accent);
-  border-color: var(--color-accent);
+}
+
+/* The underline belongs to the words, so it stays close to them however tall the link is */
+.project-card__link-label {
+  text-decoration: underline 1px var(--color-border-strong);
+  text-underline-offset: 0.35em;
+  transition: text-decoration-color var(--duration-fast) var(--ease-out);
+}
+
+.project-card__link:hover .project-card__link-label {
+  text-decoration-color: var(--color-accent);
 }
 
 /* Shown instead of a link when the code isn't public (note in js/data/projects.js) */
@@ -165,6 +174,14 @@
   min-height: 32px;
   font-size: var(--text-sm);
   color: var(--color-text-muted);
+}
+
+/* Touch screens need a tap area of at least 44px */
+@media (max-width: 899px) {
+  .project-card__link,
+  .project-card__note {
+    min-height: 44px;
+  }
 }
 
 /* ---------- One GitHub button under the grid (in index.html) ---------- */

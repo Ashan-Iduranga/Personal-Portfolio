@@ -17,7 +17,7 @@ function createProjectLink({ label, href, icon = "arrow-up-right", download = fa
   const target = download ? "" : ' target="_blank" rel="noopener"';
   return `
       <a class="project-card__link" href="${href}"${target}>
-        <i class="ph ph-${icon}" aria-hidden="true"></i> ${label}
+        <i class="ph ph-${icon}" aria-hidden="true"></i> <span class="project-card__link-label">${label}</span>
       </a>`;
 }
 
