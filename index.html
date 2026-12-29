@@ -105,8 +105,8 @@
       <nav class="navbar__menu" id="navbar-menu" aria-label="Main">
         <!-- data-stagger: the mobile menu brings these links in one after another -->
         <ul class="navbar__links" data-stagger>
-          <li><a class="navbar__link" href="#projects">Projects</a></li>
           <li><a class="navbar__link" href="#about">About</a></li>
+          <li><a class="navbar__link" href="#projects">Projects</a></li>
           <li><a class="navbar__link" href="#skills">Skills</a></li>
           <li><a class="navbar__link navbar__link--mobile-only" href="#contact">Contact</a></li>
         </ul>
@@ -192,30 +192,6 @@
       </div>
     </section>
 
-    <!-- ========== PROJECTS ========== -->
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <header class="section-head reveal">
-          <h2 class="section-title" id="projects-title" data-split="rise">Things I've built</h2>
-          <p class="section-lead">For clients, for myself and for university.</p>
-        </header>
-
-        <!-- Project cards are rendered by js/projects.js from js/data/projects.js -->
-        <div class="projects__grid" id="projects-grid"></div>
-
-        <!-- One GitHub link for all the projects, instead of a link on every card -->
-        <div class="projects__more reveal">
-          <a class="btn btn--ghost" href="https://github.com/Ashan-Iduranga" target="_blank" rel="noopener">
-            <i class="ph ph-github-logo" aria-hidden="true"></i> See all my code on GitHub
-            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
-          </a>
-        </div>
-
-        <!-- "On the workbench" ideas, rendered by js/projects.js from BREWING in js/data/projects.js -->
-        <div class="projects__brewing" id="projects-brewing"></div>
-      </div>
-    </section>
-
     <!-- ========== ABOUT ========== -->
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about__grid">
@@ -264,6 +240,30 @@
             <dd class="fact__value">Internships and freelance work, graduating in 2028</dd>
           </div>
         </dl>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="projects-title" data-split="rise">Things I've built</h2>
+          <p class="section-lead">For clients, for myself and for university.</p>
+        </header>
+
+        <!-- Project cards are rendered by js/projects.js from js/data/projects.js -->
+        <div class="projects__grid" id="projects-grid"></div>
+
+        <!-- One GitHub link for all the projects, instead of a link on every card -->
+        <div class="projects__more reveal">
+          <a class="btn btn--ghost" href="https://github.com/Ashan-Iduranga" target="_blank" rel="noopener">
+            <i class="ph ph-github-logo" aria-hidden="true"></i> See all my code on GitHub
+            <i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <!-- "On the workbench" ideas, rendered by js/projects.js from BREWING in js/data/projects.js -->
+        <div class="projects__brewing" id="projects-brewing"></div>
       </div>
     </section>
 
